@@ -1,0 +1,116 @@
+/* Entrance-animation keyframes mapped from PowerPoint's click animations.
+   Each .anim-* class is applied only at the moment an element is revealed;
+   already-revealed elements render with no class (final resting state). */
+
+.slide-anim {
+  animation-fill-mode: both;
+  animation-timing-function: ease-out;
+}
+
+@keyframes anim-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.anim-fade { animation-name: anim-fade; }
+
+@keyframes anim-zoom {
+  from { opacity: 0; transform: scale(0.3); }
+  to { opacity: 1; transform: scale(1); }
+}
+.anim-zoom { animation-name: anim-zoom; }
+
+@keyframes anim-spin {
+  from { opacity: 0; transform: rotate(-120deg) scale(0.6); }
+  to { opacity: 1; transform: rotate(0deg) scale(1); }
+}
+.anim-spin { animation-name: anim-spin; }
+
+@keyframes anim-circle {
+  from { opacity: 0; clip-path: circle(0% at 50% 50%); }
+  to { opacity: 1; clip-path: circle(75% at 50% 50%); }
+}
+.anim-circle { animation-name: anim-circle; }
+
+@keyframes anim-diamond {
+  from { opacity: 0; clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%); }
+  to { opacity: 1; clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); }
+}
+.anim-diamond { animation-name: anim-diamond; }
+
+@keyframes anim-box {
+  from { opacity: 0; clip-path: inset(45% 45% 45% 45%); }
+  to { opacity: 1; clip-path: inset(0% 0% 0% 0%); }
+}
+.anim-box { animation-name: anim-box; }
+
+@keyframes anim-fly-left {
+  from { opacity: 0; transform: translateX(-60px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.anim-fly-left { animation-name: anim-fly-left; }
+
+@keyframes anim-fly-right {
+  from { opacity: 0; transform: translateX(60px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.anim-fly-right { animation-name: anim-fly-right; }
+
+@keyframes anim-fly-top {
+  from { opacity: 0; transform: translateY(-60px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.anim-fly-top { animation-name: anim-fly-top; }
+
+@keyframes anim-fly-bottom {
+  from { opacity: 0; transform: translateY(60px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.anim-fly-bottom { animation-name: anim-fly-bottom; }
+
+@keyframes anim-fly-topLeft {
+  from { opacity: 0; transform: translate(-50px, -50px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+.anim-fly-topLeft { animation-name: anim-fly-topLeft; }
+
+@keyframes anim-fly-topRight {
+  from { opacity: 0; transform: translate(50px, -50px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+.anim-fly-topRight { animation-name: anim-fly-topRight; }
+
+@keyframes anim-fly-bottomLeft {
+  from { opacity: 0; transform: translate(-50px, 50px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+.anim-fly-bottomLeft { animation-name: anim-fly-bottomLeft; }
+
+@keyframes anim-fly-bottomRight {
+  from { opacity: 0; transform: translate(50px, 50px); }
+  to { opacity: 1; transform: translate(0, 0); }
+}
+.anim-fly-bottomRight { animation-name: anim-fly-bottomRight; }
+
+@keyframes anim-wipe-left {
+  from { opacity: 1; clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+.anim-wipe-left { animation-name: anim-wipe-left; }
+
+@keyframes anim-wipe-right {
+  from { opacity: 1; clip-path: inset(0 0 0 100%); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+.anim-wipe-right { animation-name: anim-wipe-right; }
+
+@keyframes anim-wipe-top {
+  from { opacity: 1; clip-path: inset(0 0 100% 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+.anim-wipe-top { animation-name: anim-wipe-top; }
+
+@keyframes anim-wipe-bottom {
+  from { opacity: 1; clip-path: inset(100% 0 0 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+.anim-wipe-bottom { animation-name: anim-wipe-bottom; }
